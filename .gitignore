@@ -1,0 +1,48 @@
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python virtual environments
+venv/
+venv-dml/
+**/venv/
+**/venv-dml/
+python311/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Face embeddings and biometric data
+**/face_embeddings*.json
+**/*embedding*.json
+
+# Private datasets and uploaded images
+/data/
+**/uploads/
+**/enrollment_images/
+**/student_photos/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+.turbo/
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
